@@ -1,9 +1,16 @@
 [
   {
-    "id": "carey-correa-jain-2026",
-    "paper": "When Prices Begin to Reflect Risk: Evidence from a Reform in Hazard Insurance for U.S. Mortgages",
-    "authors": "Matthew Carey, Ricardo Correa, and Anil Jain",
-    "event": "System Conference on Financial Institutions, Regulation, and Markets",
+    "id": "nguyen-2026",
+    "paper": "Competitors or Partners? Private Credit and the Reorganization of Banking Intermediation",
+    "authors": "Ly Nguyen",
+    "event": "Fourth Women in Central Banking Workshop",
+    "date": "2026-11-01"
+  },
+  {
+    "id": "ospital-2026",
+    "paper": "Housing Supply, Property Insurance, and Exposure to Wildfire Risk",
+    "authors": "Augusto Ospital",
+    "event": "20th North American Meeting of the Urban Economics Association",
     "date": "2026-09-01"
   },
   {
@@ -14,10 +21,10 @@
     "date": "2026-09-01"
   },
   {
-    "id": "ospital-2026",
-    "paper": "Housing Supply, Property Insurance, and Exposure to Wildfire Risk",
-    "authors": "Augusto Ospital",
-    "event": "20th North American Meeting of the Urban Economics Association",
+    "id": "carey-correa-jain-2026",
+    "paper": "When Prices Begin to Reflect Risk: Evidence from a Reform in Hazard Insurance for U.S. Mortgages",
+    "authors": "Matthew Carey, Ricardo Correa, and Anil Jain",
+    "event": "System Conference on Financial Institutions, Regulation, and Markets",
     "date": "2026-09-01"
   },
   {
