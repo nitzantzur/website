@@ -9,6 +9,7 @@ import WorkingPapers from '@/pages/WorkingPapers'
 import Discussions from '@/pages/Discussions'
 import Media from '@/pages/Media'
 import OtherPublications from '@/pages/OtherPublications'
+import Service from '@/pages/Service'
 
 declare global {
   interface Window {
@@ -37,6 +38,7 @@ export default function App() {
             <Route path="/discussions" element={<Discussions />} />
             <Route path="/media" element={<Media />} />
             <Route path="/policy-publications" element={<OtherPublications />} />
+            <Route path="/service" element={<Service />} />
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
         </AnimatePresence>

@@ -12,7 +12,7 @@ export interface Bio {
   links: {
     google_scholar: string
     repec: string
-    ssrn: string
+    ssrn?: string
     github: string
     linkedin: string
     dallas_fed_profile: string
@@ -59,16 +59,6 @@ export interface MediaItem {
   url: string
   type: 'article' | 'podcast' | 'interview' | 'op-ed' | 'radio' | 'video'
   description?: string
-}
-
-export interface Talk {
-  id: string
-  title: string
-  event: string
-  location: string
-  date: string
-  slides_url?: string
-  type: 'conference' | 'seminar' | 'invited' | 'workshop'
 }
 
 export interface ServiceCategory {

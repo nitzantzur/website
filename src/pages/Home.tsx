@@ -55,7 +55,6 @@ export default function Home() {
 
   const links: LinkItem[] = [
     { label: 'Google Scholar', href: bio.links.google_scholar, icon: <GoogleScholarIcon /> },
-    { label: 'SSRN', href: bio.links.ssrn, icon: <GenericLinkIcon /> },
     { label: 'GitHub', href: bio.links.github, icon: <GitHubIcon /> },
     { label: 'LinkedIn', href: bio.links.linkedin, icon: <LinkedInIcon /> },
     { label: 'Dallas Fed', href: bio.links.dallas_fed_profile, icon: <img src="/dallasfed-icon.png" alt="" className="w-5 h-5 -m-0.5 object-contain" /> },

@@ -9,6 +9,7 @@ const navItems = [
   { to: '/policy-publications', label: 'Policy Publications' },
   { to: '/discussions', label: 'Discussions' },
   { to: '/media', label: 'Media' },
+  { to: '/service', label: 'Service' },
 ]
 
 export default function NavBar() {
