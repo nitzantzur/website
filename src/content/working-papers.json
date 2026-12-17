@@ -26,12 +26,13 @@
   {
     "id": "wildfire-pollution-healthcare-municipal-finance",
     "title": "Up in Smoke: The Impact of Wildfire Pollution on Healthcare Municipal Finance",
-    "coauthors": ["Lopez, Luis", "Murphy, Dermot", "Wilkof, Sean"],
+    "coauthors": ["Lopez, Luis", "Murphy, Dermot", "Wilkoff, Sean"],
     "date": "2024-01",
     "abstract": "Wildfire smoke pollution is associated with significantly higher healthcare municipal borrowing costs. Using data on wildfire smoke exposure and municipal bond offerings by hospitals and health systems, we find that smoke-exposed issuers face higher yields at issuance. The effects are concentrated in areas with greater pollution exposure and among issuers with weaker balance sheets, consistent with investors pricing climate-related demand risk into healthcare municipal debt. The results highlight an underappreciated channel through which wildfire risk affects public finance.",
     "ssrn": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5040273",
     "pdf": "",
-    "status": "under-review",
+    "status": "revise-resubmit",
+    "journal": "Journal of Financial and Quantitative Analysis",
     "tags": ["environmental economics", "wildfires", "municipal finance", "healthcare"]
   },
   {
